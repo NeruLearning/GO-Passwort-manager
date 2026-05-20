@@ -1,0 +1,6 @@
+# Local secrets and data files
+master.key
+passwords.dat
+passwords.dat.*
+.env
+.env.*
