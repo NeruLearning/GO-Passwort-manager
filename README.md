@@ -102,3 +102,5 @@ GO-Passwort manager/
 └── storage/
     └── filemanager.go    (Dateiverwaltung)
 ```
+
+![](https://media.tenor.com/-WEizP3LZb8AAAAi/ha-ha.gif)
